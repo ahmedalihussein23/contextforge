@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "contextforge-cli"
+version = "0.1.0"
+description = "Deterministic, safety-aware repository context selection with explicit byte budgets."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+contextforge = "contextforge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

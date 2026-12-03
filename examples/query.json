@@ -1,0 +1,6 @@
+{
+  "query": "model routing fallback retry",
+  "budget_bytes": 12000,
+  "max_file_bytes": 200000,
+  "ignore": ["data/**", "fixtures/private/**"]
+}
